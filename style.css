@@ -1,0 +1,43 @@
+body {
+  box-sizing: border-box;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+}
+
+.container {
+  background-color: darkolivegreen;
+  width: 400px;
+  height: 200px;
+  border: 3px solid red;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  background-color: lightgreen;
+  /* color: blanchedalmond; */
+  border: 3px solid white;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+ul {
+  border: 3px solid black;
+  list-style: none;
+  text-align: center;
+  padding: 0;
+}
+
+li {
+  background-color: rgb(173, 235, 145);
+  width: auto;
+  height: 30px;
+  margin: 0px auto;
+  padding: 0;
+}
+
+a {
+  color: black;
+}
